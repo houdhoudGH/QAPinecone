@@ -1,0 +1,9 @@
+langchain
+pinecone-client
+pypdf
+huggingface_hub
+langchain-community
+langchain-huggingface
+python-dotenv
+PyPDF2
+transformers
